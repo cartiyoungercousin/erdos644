@@ -16,6 +16,13 @@ Levels: **LEAN** = machine-checked. **VERIFIED** = hand proof that passed an ind
 | Waste adversary | the seven-request endgame is refuted below $4k/5$ | FRESH_C | LEAN (`Waste.lean`) |
 | Reduction CP ⇐ $(\Sigma)$ | the core window follows from one of three configurations | CORE §38 | VERIFIED (`Qprime_Sigma_density.md`) |
 
+### Relaxed version (more than seven members)
+
+| Result | Statement (brief) | Proof | Check |
+|---|---|---|---|
+| Nine members | any 9 members have a 2-point transversal ⇒ τ ≤ ⌊3k/4⌋ + 18. Not a bound for seven members | [`notes/NINE.md`](../notes/NINE.md) | LEAN (`Nine/Main.lean`), reviewed in a fresh AI session |
+| Eleven members | the same with 11 members and ⌊3k/4⌋ + 2, no certificate | [`notes/NINE.md`](../notes/NINE.md) | LEAN (`Nine/Eleven.lean`) |
+
 ## 2. Finishing tools (core window)
 
 | Result | Statement (brief) | Proof | Check |

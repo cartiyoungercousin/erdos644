@@ -15,22 +15,23 @@ fi
 
 # 2. Banned escape hatches anywhere in Lean sources (comments included, to be safe).
 banned='\bsorry\b|\badmit\b|^\s*axiom\b|\bnative_decide\b|implemented_by|@\[extern|\bunsafe\b|debug\.skipKernelTC|Lean\.ofReduceBool|trustCompiler'
-if grep -rnE "$banned" Lean644 Lean644.lean; then
+if grep -rnE "$banned" Lean644 Lean644.lean Nine Nine.lean; then
   echo "FAIL: banned construct found (see above)"
   fail=1
 else
   echo "ok: no banned constructs"
 fi
 
-# 3. Axiom audit of headline theorems (added once they exist): see Lean644/Audit.lean.
-if [ -f Lean644/Audit.lean ]; then
-  out=$(lake env lean Lean644/Audit.lean 2>&1)
+# 3. Axiom audit of headline theorems (added once they exist): see Lean644/Audit.lean and Nine/Audit.lean.
+for audit in Lean644/Audit.lean Nine/Audit.lean; do
+  [ -f "$audit" ] || continue
+  out=$(lake env lean "$audit" 2>&1) || { echo "$out"; echo "FAIL: $audit does not compile"; fail=1; }
   echo "$out"
   if echo "$out" | grep -E "depends on axioms" | grep -vE "^.*\[(propext|Classical\.choice|Quot\.sound)(, (propext|Classical\.choice|Quot\.sound))*\]$" | grep -q .; then
     echo "FAIL: non-standard axioms"
     fail=1
   fi
   if echo "$out" | grep -q "sorryAx"; then echo "FAIL: sorryAx"; fail=1; fi
-fi
+done
 
 exit $fail

@@ -1,6 +1,6 @@
 # Erdős problem #644: partial results, not a solution
 
-This repository is my attempt at Erdős problem #644, a question about small transversals in uniform hypergraphs. The problem is still open. I proved some bounds that hold when the ground set is small, ruled out several kinds of counterexample, and wrote down where every approach I tried got stuck. Nothing here improves the best published bound.
+This repository is my attempt at Erdős problem #644, a question about small transversals in uniform hypergraphs. The problem is still open. I proved some bounds that hold when the ground set is small, ruled out several kinds of counterexample, and wrote down where every approach I tried got stuck. Nothing here improves the best published bound for seven members.
 
 I did this work with AI agents. Claude agents did most of the exploration, wrote most of the proofs and code, and checked each other's proofs in separate sessions. A few folder names, such as `compute/fableA/` and `compute/fableC/`, refer to those agent sessions. When this README says a proof was "checked", it means a fresh AI session went through it line by line and ran its own code. No human referee has checked any of it. The Lean lemmas are the exception: the Lean kernel checks those.
 
@@ -28,6 +28,16 @@ The main results are bounds on τ in terms of n, the number of points the family
 6. About 20 lemmas are formalised in Lean 4 with Mathlib, in [`Lean644/`](Lean644/). They include the reductions, the Fano criterion and a one-anchor bound τ ≤ ⌈(n−k)/3⌉ + 2⌈k/4⌉.
 
 [`reports/FINAL_SUMMARY.md`](reports/FINAL_SUMMARY.md) lists every result with its exact statement, proof location and how it was checked. It also lists the results that only have an unchecked proof. [`notes/LEDGER.md`](notes/LEDGER.md) is the authoritative record of each claim's status.
+
+### A relaxed version: nine members instead of seven
+
+This is not a bound on f(k,7). If any 9 members of a k-uniform family (repetition allowed) have a transversal of size at most 2, then
+
+  τ ≤ ⌊3k/4⌋ + 18.
+
+So the constant 3/4 in Erdős's question is forced if "seven" is replaced by "nine". The question itself is the same statement with seven, and that is still open. The proof is in Lean, with standard axioms only and no `native_decide`: theorem `Nine.nine` in [`Nine/Main.lean`](Nine/Main.lean). It picks three members adaptively and then covers the remaining pairs of points by six blocks. The covering uses a certificate with 379 cases that the Lean kernel checks. A version with 11 members has a short hand proof (`Nine.eleven`, constant 2). See [`notes/NINE.md`](notes/NINE.md).
+
+I have not been able to check whether this is new. I could not get Kostochka's paper on property (p,2) (Combinatorica 22 (2002) 275–285), which studies f(k,p) for large p.
 
 ## What is open
 
@@ -66,6 +76,7 @@ Every claim in the notes carries one of four labels. LEAN means checked by the L
 | `reports/` | The final summary, the paper draft (`PAPER.pdf`), the catalogue of failed routes, and briefs written for outside readers |
 | `notes/` | Working notes for each research round, the claim ledger, and the AI referee reports in `notes/verify/` |
 | `Lean644/` | Lean 4 formalisation. `Statements.lean` holds the frozen headline statements |
+| `Nine/` | Lean proof of the nine-member version, separate from `Lean644/` |
 | `compute/` | Search, SAT, LP and MILP scripts with their logs and certificates (see `compute/README.md`) |
 | `docs/` | Results index, glossary and verification guide |
 | `scripts/` | The Lean trust check |

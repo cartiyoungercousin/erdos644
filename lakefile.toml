@@ -1,7 +1,7 @@
 name = "lean644"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Lean644"]
+defaultTargets = ["Lean644", "Nine"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -16,3 +16,6 @@ rev = "v4.37.0-rc1"
 
 [[lean_lib]]
 name = "Lean644"
+
+[[lean_lib]]
+name = "Nine"
