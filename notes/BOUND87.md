@@ -1,5 +1,7 @@
 # A machine-checked bound: τ ≤ ⌈87k/100⌉ + 52 (not a solution of #644)
 
+*A stronger bound, τ ≤ ⌈173k/200⌉ + 3, is in [BOUND865.md](BOUND865.md).*
+
 **Theorem.** Every finite k-uniform family in which any at most 7 members have a 2-point transversal has
 τ ≤ ⌈87k/100⌉ + 52, on any number of points. Lean: `Erdos644.bound_87_ceil` in `Cert087/Main.lean`
 (`bound_87'` states it with the definitions unfolded and exactly seven members, k ≥ 1).

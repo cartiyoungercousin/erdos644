@@ -26,4 +26,10 @@ roots = ["RouteB.Defs"]
 
 [[lean_lib]]
 name = "Cert087"
-roots = ["Cert087.Main"]
+roots = ["Cert087"]
+globs = ["Cert087.+"]
+
+[[lean_lib]]
+name = "Cert865"
+roots = ["Cert865"]
+globs = ["Cert865.+"]
