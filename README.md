@@ -39,6 +39,13 @@ So the constant 3/4 in Erdős's question is forced if "seven" is replaced by "ni
 
 I have not been able to check whether this is new. I could not get Kostochka's paper on property (p,2) (Combinatorica 22 (2002) 275–285), which studies f(k,p) for large p.
 
+## Two further notes
+
+- [`notes/BARRIER.md`](notes/BARRIER.md): a limit on one kind of proof. At n = 1.825k, a strategy that only asks, one at a time, for members avoiding chosen sets of at most 0.752k points cannot be sure of finding a bad seven within exp(8·10⁻¹¹k) requests (1000 divides k, k large). This says nothing about whether a (7,2) family with τ > 0.752k exists. It relies on the computer-assisted classification in result 3; its own certificate is checked by [`compute/barrier/`](compute/barrier/).
+- [`notes/NESTED_DUMP.md`](notes/NESTED_DUMP.md): with e = τ − 3k/4 and s = n − 7k/4, every k-uniform (7,2) family on n points has e ≤ s/4 + 33/16 if n ≤ (39k−2)/20, and e ≤ 5s/21 + 44/21 if n ≤ (84k+8)/45.
+
+Status of both: hand proofs checked by separate AI sessions, not by any human referee, not Lean-checked; novelty not checked; not a solution of #644.
+
 ## What is open
 
 The hard case is families on fewer than 11k/6 points with τ ≥ (3/4 + ε)k. By result 3, any bad seven there is of Fano type, so the question becomes whether such a family must contain a Fano-shaped seven. Above 2k other shapes of bad seven appear, and since padding makes large n equivalent to the whole problem, that case is open too.
@@ -67,7 +74,7 @@ The other exact computations are the 716 linear programs behind the Fano classif
 
 ## Status labels
 
-Every claim in the notes carries one of four labels. LEAN means checked by the Lean kernel with standard axioms and no `sorry`. VERIFIED means a proof that passed a separate AI referee pass, in a fresh session with its own code, as recorded in [`notes/verify/`](notes/verify/). EXACT means an exhaustive or exact computation, with certificates re-checked by separate code where stated. HAND means a proof written during the project that has had no such pass.
+Apart from `notes/BARRIER.md` and `notes/NESTED_DUMP.md`, which state their status at the top, every claim in the notes carries one of four labels. LEAN means checked by the Lean kernel with standard axioms and no `sorry`. VERIFIED means a proof that passed a separate AI referee pass, in a fresh session with its own code, as recorded in [`notes/verify/`](notes/verify/). EXACT means an exhaustive or exact computation, with certificates re-checked by separate code where stated. HAND means a proof written during the project that has had no such pass.
 
 ## Layout
 
