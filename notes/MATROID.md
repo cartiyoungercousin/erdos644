@@ -58,5 +58,6 @@ does not span misses many points. The first property holds only for bases of mat
 
 A weaker error term, O(√k), follows from a random colouring and the inequality: if every cocircuit has more than T points,
 a random p-subset spans with probability at least Pr[Bin(T + k, p) ≥ k]. That inequality is not new: it follows from the
-non-negativity of the h-vector of a matroid complex (Björner; see J. Huh, arXiv:1201.2915). We did not find the theorem
-above stated anywhere we searched; older work on network reliability (Ball and Provan 1982, Lomonosov 1974) was not read.
+non-negativity of the h-vector of a matroid complex (Björner; see J. Huh, arXiv:1201.2915). **The theorem itself is not new:** [Plasma AI's research wiki](https://github.com/plasma-ai/erdos/blob/main/wiki/research/erdos_644/matroid_base_families.md)
+(page dated 22 September 2026, found by us on 22 December) states it with τ ≤ 3(k−1)/4 + 192, and for every r. We compared
+the statements, not the proofs. What this note adds is a smaller constant and a Lean check. Older work on network reliability (Ball and Provan 1982, Lomonosov 1974) was not read.

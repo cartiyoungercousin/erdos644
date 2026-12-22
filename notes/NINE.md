@@ -1,5 +1,8 @@
 # Nine members force 3k/4
 
+**Earlier and stronger claim elsewhere:** [Plasma AI's wiki](https://github.com/plasma-ai/erdos/blob/main/wiki/problems/set_systems/E0644/claims/2026_10_19_plasma_ai.md)
+states τ ≤ ⌈3k/4⌉ + 1 for 9 members (dated 19 October 2026; not checked here). The version below is weaker, and Lean-checked.
+
 **Status: LEAN.** This does not solve problem 644, which is the same statement with seven members. Novelty is unchecked:
 Kostochka, Combinatorica 22 (2002) 275–285, on property (p,2) for large p, was not available.
 
