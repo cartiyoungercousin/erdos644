@@ -55,5 +55,5 @@ Hence N < 7(k + u + 3)/4, so |V| < 7(k + u + 3)/4 + 3(d − u). Any |V| − k + 
 
 ## What it does not cover
 
-Every family can be written this way if d is as large as |V| and members are removed, so the content is in small d and full
-level sets. Open: labels in other groups, and families that contain only *most* of a level set.
+Every k-uniform family on V can be written this way with d = |V| (label the points by a basis), so the content is in
+small d. Open: labels in other groups, and families that contain only *most* of a level set.
