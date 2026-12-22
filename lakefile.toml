@@ -1,7 +1,7 @@
 name = "lean644"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Lean644", "Nine"]
+defaultTargets = ["Lean644", "Nine", "Parity", "Matroidal"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -19,6 +19,16 @@ name = "Lean644"
 
 [[lean_lib]]
 name = "Nine"
+
+[[lean_lib]]
+name = "Parity"
+roots = ["Parity.Final"]
+globs = ["Parity.+"]
+
+[[lean_lib]]
+name = "Matroidal"
+roots = ["Matroidal.Main"]
+globs = ["Matroidal.+"]
 
 [[lean_lib]]
 name = "RouteB"

@@ -5,7 +5,9 @@ Say a family has property (p,q) if any at most p of its members have a transvers
 **Theorem.** Let H be the set of bases of a finite matroid of rank k ≥ 1, and suppose H has property (7,2). Then
 τ(H) ≤ 3k/4 + 144. The constant 3/4 cannot be lowered. The constant 144 is not optimised.
 
-**Status.** Written and checked by AI sessions; no human referee; not formalised in Lean. General k-uniform families are
+**Status.** Written and checked by AI sessions; no human referee. The theorem for finite ground sets, with constant 144, is
+checked in Lean (`Matroidal.matroid_bound` in `Matroidal/Main.lean`; the Lean proof simplifies the one below in places);
+the (p,q) version is not. General k-uniform families are
 not covered, so this gives no bound on f(k,7).
 
 ## Proof

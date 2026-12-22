@@ -20,9 +20,9 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A bound for all families, checked by Lean:** every k-uniform (7,2) family has τ ≤ ⌈3001k/3500⌉ + 3 (about 0.8574k), which is below ⌈7k/8⌉ once k ≥ 225. No priority or record is claimed. Proof and limits: [`notes/BOUND8575.md`](notes/BOUND8575.md); the earlier, weaker version is [`notes/BOUND865.md`](notes/BOUND865.md).
 
-**A special case of the conjecture:** if the members are the bases of a matroid of rank k, then property (7,2) gives τ ≤ 3k/4 + 144, and 3/4 is best possible. Not Lean checked and not refereed by a person. See [`notes/MATROID.md`](notes/MATROID.md).
+**A special case of the conjecture:** if the members are the bases of a matroid of rank k, then property (7,2) gives τ ≤ 3k/4 + 144, and 3/4 is best possible. Checked by Lean for finite ground sets ([`Matroidal/Main.lean`](Matroidal/Main.lean), `Matroidal.matroid_bound`); not refereed by a person. See [`notes/MATROID.md`](notes/MATROID.md).
 
-**Another special case:** for parity-type families (all k-sets whose point labels in F₂^d sum into a given set), property (7,2) gives τ < 3k/4 + 3d + 7, so the conjecture holds when d = o(k). See [`notes/QUOTIENT.md`](notes/QUOTIENT.md).
+**Another special case:** for parity-type families (all k-sets whose point labels in F₂^d sum into a given set), property (7,2) gives τ < 3k/4 + 3d + 7, so the conjecture holds when d = o(k). Checked by Lean ([`Parity/Final.lean`](Parity/Final.lean), `Parity.parity_bound`); not refereed by a person. See [`notes/QUOTIENT.md`](notes/QUOTIENT.md).
 
 The main results are bounds on τ in terms of n, the number of points the family lives on. They do not bound f(k,7) on their own, because adding a fresh private point to every member keeps property (7,2) and τ while making n as large as you like. They do say that a counterexample must use many points. Write s = n − 7k/4.
 

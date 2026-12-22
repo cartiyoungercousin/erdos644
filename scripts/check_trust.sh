@@ -15,7 +15,7 @@ fi
 
 # 2. Banned escape hatches anywhere in Lean sources (comments included, to be safe).
 banned='\bsorry\b|\badmit\b|^\s*axiom\b|\bnative_decide\b|implemented_by|@\[extern|\bunsafe\b|debug\.skipKernelTC|Lean\.ofReduceBool|trustCompiler'
-if grep -rnE "$banned" Lean644 Lean644.lean Nine Nine.lean; then
+if grep -rnE "$banned" Lean644 Lean644.lean Nine Nine.lean Parity Matroidal; then
   echo "FAIL: banned construct found (see above)"
   fail=1
 else
@@ -23,7 +23,7 @@ else
 fi
 
 # 3. Axiom audit of headline theorems (added once they exist): see Lean644/Audit.lean and Nine/Audit.lean.
-for audit in Lean644/Audit.lean Nine/Audit.lean; do
+for audit in Lean644/Audit.lean Nine/Audit.lean Parity/Audit.lean Matroidal/Audit.lean; do
   [ -f "$audit" ] || continue
   out=$(lake env lean "$audit" 2>&1) || { echo "$out"; echo "FAIL: $audit does not compile"; fail=1; }
   echo "$out"

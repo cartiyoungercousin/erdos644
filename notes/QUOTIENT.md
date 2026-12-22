@@ -9,7 +9,8 @@ any Boolean rule on the parities of |A ∩ X_i| for d sets X_i, and coset unions
 So such families satisfy τ ≤ (3/4 + o(1))k whenever d = o(k). The complete family (d = 0) and the parity family that
 gives the lower bound 3k/4 + 1 (d = 1) are both of this form.
 
-**Status.** Written and checked by AI sessions; no human referee; not formalised in Lean. It covers only families that
+**Status.** Written and checked by AI sessions; no human referee. The theorem is checked in Lean
+(`Parity.parity_bound` in `Parity/Final.lean`; base packing is proved there rather than quoted). It covers only families that
 consist of *all* k-sets with the given label sums. It gives no bound on f(k,7).
 
 ## Proof
