@@ -1,6 +1,6 @@
 # Erdős problem #644: partial results, not a solution
 
-This repository is my attempt at Erdős problem #644, a question about small transversals in uniform hypergraphs. The problem is still open. I proved some bounds that hold when the ground set is small, ruled out several kinds of counterexample, and wrote down where every approach I tried got stuck. Nothing here improves the best published bound for seven members.
+This repository is my attempt at Erdős problem #644, a question about small transversals in uniform hypergraphs. The problem is still open. I proved some bounds that hold when the ground set is small, ruled out several kinds of counterexample, and wrote down where every approach I tried got stuck. Nothing here settles it. The upper bound for seven members is improved over the published one only by a little: see [notes/BOUND865.md](notes/BOUND865.md).
 
 I did this work with AI agents. Claude agents did most of the exploration, wrote most of the proofs and code, and checked each other's proofs in separate sessions. A few folder names, such as `compute/fableA/` and `compute/fableC/`, refer to those agent sessions. When this README says a proof was "checked", it means a fresh AI session went through it line by line and ran its own code. No human referee has checked any of it. The Lean lemmas are the exception: the Lean kernel checks those.
 
@@ -17,6 +17,8 @@ For r = 3, 4, 5, 6 the answer is known exactly: f(k,r) is 2k, ⌊3k/2⌋, ⌊5k/
 So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/4 + o(1))k. Call seven members with no 2-point transversal a bad seven. A yes needs a proof that τ ≥ (3/4 + ε)k forces a bad seven. A no needs a sequence of (7,2) families with τ ≥ (3/4 + ε)k.
 
 ## What I proved
+
+**A bound for all families, checked by Lean:** every k-uniform (7,2) family has τ ≤ ⌈173k/200⌉ + 3, which is below ⌈7k/8⌉ once k ≥ 393. No priority or record is claimed. Proof and limits: [`notes/BOUND865.md`](notes/BOUND865.md).
 
 The main results are bounds on τ in terms of n, the number of points the family lives on. They do not bound f(k,7) on their own, because adding a fresh private point to every member keeps property (7,2) and τ while making n as large as you like. They do say that a counterexample must use many points. Write s = n − 7k/4.
 
