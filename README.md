@@ -22,6 +22,8 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A special case of the conjecture:** if the members are the bases of a matroid of rank k, then property (7,2) gives τ ≤ 3k/4 + 144, and 3/4 is best possible. Not Lean checked and not refereed by a person. See [`notes/MATROID.md`](notes/MATROID.md).
 
+**Another special case:** for parity-type families (all k-sets whose point labels in F₂^d sum into a given set), property (7,2) gives τ < 3k/4 + 3d + 7, so the conjecture holds when d = o(k). See [`notes/QUOTIENT.md`](notes/QUOTIENT.md).
+
 The main results are bounds on τ in terms of n, the number of points the family lives on. They do not bound f(k,7) on their own, because adding a fresh private point to every member keeps property (7,2) and τ while making n as large as you like. They do say that a counterexample must use many points. Write s = n − 7k/4.
 
 1. For every k-uniform (7,2)-family on n ≤ 2k points, τ ≤ (3n + 3k + 21)/11. Measured from 3k/4, the excess grows like (3/11)s. The best slope I had before this, from a lemma checked in Lean, was 1/3. The proof is Theorem 9.5 of the paper draft [`reports/PAPER.tex`](reports/PAPER.tex), with the check in [`notes/verify/PEN_P1.md`](notes/verify/PEN_P1.md) and code in [`compute/verify_pen/`](compute/verify_pen/).
