@@ -33,3 +33,8 @@ globs = ["Cert087.+"]
 name = "Cert865"
 roots = ["Cert865"]
 globs = ["Cert865.+"]
+
+[[lean_lib]]
+name = "Cert8575"
+roots = ["Cert8575"]
+globs = ["Cert8575.+"]
