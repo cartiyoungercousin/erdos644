@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Erdős problem #644: partial results, not a solution"
+message: "If you use results, code or notes from this repository, please cite it. Cite the original authors for results that are theirs."
+type: software
+authors:
+  - family-names: "Srivastava"
+    given-names: "Aarush"
+date-released: "2026-12-22"
+commit: "371dbb40af46ec1a517a2a7f1282ba41417787b4"
+abstract: >-
+  Partial results on Erdős problem #644 (transversals of families of k-sets
+  in which any 7 members are met by 2 points), including a Lean-checked bound
+  of ceil(3001k/3500)+3. The conjectured 3k/4 remains open. Work done with AI
+  agents.
