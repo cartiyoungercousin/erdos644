@@ -19,3 +19,11 @@ name = "Lean644"
 
 [[lean_lib]]
 name = "Nine"
+
+[[lean_lib]]
+name = "RouteB"
+roots = ["RouteB.Defs"]
+
+[[lean_lib]]
+name = "Cert087"
+roots = ["Cert087.Main"]
