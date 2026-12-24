@@ -14,3 +14,4 @@ notes/sources/
 __pycache__/
 *.so
 /compute/below157/engine/out.json
+*.dump
