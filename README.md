@@ -1,6 +1,6 @@
 # Erdős problem #644: partial results, not a solution
 
-This repository is my attempt at Erdős problem #644, a question about small transversals in uniform hypergraphs. The problem is still open. I proved some bounds that hold when the ground set is small, ruled out several kinds of counterexample, and wrote down where every approach I tried got stuck. Nothing here settles it. The upper bound for seven members is improved over the published one only by a little: see [notes/BOUND8575.md](notes/BOUND8575.md).
+This repository is my attempt at Erdős problem #644, a question about small transversals in uniform hypergraphs. The problem is still open. I proved some bounds that hold when the ground set is small, ruled out several kinds of counterexample, and wrote down where every approach I tried got stuck. Nothing here settles it. The best upper bound here for seven members, in [`bound1569/`](bound1569/), improves only slightly on another author's 157k/187.
 
 I did this work with AI agents. Claude agents did most of the exploration, wrote most of the proofs and code, and checked each other's proofs in separate sessions. A few folder names, such as `compute/fableA/` and `compute/fableC/`, refer to those agent sessions. When this README says a proof was "checked", it means a fresh AI session went through it line by line and ran its own code. No human referee has checked any of it. The Lean lemmas are the exception: the Lean kernel checks those.
 
@@ -20,7 +20,7 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A bound for all families, checked by Lean:** every k-uniform (7,2) family has τ ≤ ⌈3001k/3500⌉ + 3 (about 0.8574k), which is below ⌈7k/8⌉ once k ≥ 225. No priority or record is claimed. Proof and limits: [`notes/BOUND8575.md`](notes/BOUND8575.md); the earlier, weaker version is [`notes/BOUND865.md`](notes/BOUND865.md).
 
-**A slightly better bound, checked by Lean:** τ ≤ ⌈156977k/187000⌉ + 1000002 for k ≥ 10¹² (about 0.83945k), and ⌈156977k/187000⌉ + 2·10¹² for every k. It builds on F. Moreno Ruiz's bound ⌈157k/187⌉ + 1, and the method is that author's (formalised here in [`Bound157/`](Bound157/)). No human referee; novelty checked only by a web search. Details: [`notes/BOUND156977.md`](notes/BOUND156977.md).
+**A slightly better bound, checked by Lean:** τ ≤ ⌈156900k/187000⌉ + 1000002 for k ≥ 10¹² (about 0.83904k), and ⌈156900k/187000⌉ + 2·10¹² for every k. It builds on F. Moreno Ruiz's bound ⌈157k/187⌉ + 1, and the method is that author's: Lemmas 1–4 of that proof, and its requests and covering patterns (with others found by computer) as moves of a computer search. No human referee; whether it is new has not been checked thoroughly. Proof, credit and how to rebuild it: [`bound1569/`](bound1569/). An earlier, weaker version (156.977) is in [`notes/BOUND156977.md`](notes/BOUND156977.md).
 
 The main results are bounds on τ in terms of n, the number of points the family lives on. They do not bound f(k,7) on their own, because adding a fresh private point to every member keeps property (7,2) and τ while making n as large as you like. They do say that a counterexample must use many points. Write s = n − 7k/4.
 
@@ -87,6 +87,7 @@ Apart from `notes/BARRIER.md` and `notes/NESTED_DUMP.md`, which state their stat
 | `reports/` | The final summary, the paper draft (`PAPER.pdf`), the catalogue of failed routes, and briefs written for outside readers |
 | `notes/` | Working notes for each research round, the claim ledger, and the AI referee reports in `notes/verify/` |
 | `Lean644/` | Lean 4 formalisation. `Statements.lean` holds the frozen headline statements |
+| `bound1569/` | Lean proof of the 156.9k/187 bound, with the script that rebuilds it |
 | `Nine/` | Lean proof of the nine-member version, separate from `Lean644/` |
 | `compute/` | Search, SAT, LP and MILP scripts with their logs and certificates (see `compute/README.md`) |
 | `docs/` | Results index, glossary and verification guide |
