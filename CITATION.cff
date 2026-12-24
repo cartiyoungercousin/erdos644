@@ -6,6 +6,7 @@ authors:
   - family-names: "Srivastava"
     given-names: "Aarush"
 date-released: "2026-12-24"
+commit: "1b73d0b3fd12719ce227fdf5ef3137749d9ee781"
 abstract: >-
   Partial results on Erdős problem #644 (transversals of families of k-sets
   in which any 7 members are met by 2 points), including Lean-checked upper
