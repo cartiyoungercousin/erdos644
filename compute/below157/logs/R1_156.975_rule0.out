@@ -1,0 +1,4 @@
+closed nodes 2213 leaves 5429 depth 57 scans 0 time 7.5 lib {3: 2, 4: 278, 5: 600}
+CERT: closures certified exactly 9531 of 9531 failures 0 [] worst t-bound 156.9748027450401 max trace slack 2e-09 max request overshoot 0.0
+dlp highs-fallbacks 0
+wall 7.53

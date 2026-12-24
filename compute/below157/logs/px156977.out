@@ -1,0 +1,3 @@
+t= 156977/1000 [] checks 376 failed 2 3s {'lp': 1695, 'dual_cert': 1205, 'exact_lp': 0, 'fail': 0, 'exact_time': 0.0}
+   FAIL S9 x0=x 63.5<m*<68 | counterpoint {'b': np.float64(74.1), 'd': np.float64(96.9), 'ep': np.float64(2.376), 'x': np.float64(73.67), 'y': np.float64(69.682), 'z': np.float64(46.322)}
+   FAIL S9 x0=y 63.5<m*<68 | counterpoint {'b': np.float64(74.1), 'd': np.float64(96.9), 'ep': np.float64(3.705), 'x': np.float64(72.341), 'y': np.float64(72.341), 'z': np.float64(47.651)}

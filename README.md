@@ -20,6 +20,8 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A bound for all families, checked by Lean:** every k-uniform (7,2) family has τ ≤ ⌈3001k/3500⌉ + 3 (about 0.8574k), which is below ⌈7k/8⌉ once k ≥ 225. No priority or record is claimed. Proof and limits: [`notes/BOUND8575.md`](notes/BOUND8575.md); the earlier, weaker version is [`notes/BOUND865.md`](notes/BOUND865.md).
 
+**A candidate below 157k/187, not verified:** τ ≤ 156.977k/187 + O(1), about 0.83945k. It is **not refereed and not checked by Lean**. It builds on F. Moreno Ruiz's bound ⌈157k/187⌉ + 1, whose proof is that author's work and is formalised here in [`Bound157/`](Bound157/). The argument, its weak points and the commands to run it are in [`notes/BOUND156977.md`](notes/BOUND156977.md). Please try to break it.
+
 The main results are bounds on τ in terms of n, the number of points the family lives on. They do not bound f(k,7) on their own, because adding a fresh private point to every member keeps property (7,2) and τ while making n as large as you like. They do say that a counterexample must use many points. Write s = n − 7k/4.
 
 1. For every k-uniform (7,2)-family on n ≤ 2k points, τ ≤ (3n + 3k + 21)/11. Measured from 3k/4, the excess grows like (3/11)s. The best slope I had before this, from a lemma checked in Lean, was 1/3. The proof is Theorem 9.5 of the paper draft [`reports/PAPER.tex`](reports/PAPER.tex), with the check in [`notes/verify/PEN_P1.md`](notes/verify/PEN_P1.md) and code in [`compute/verify_pen/`](compute/verify_pen/).

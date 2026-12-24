@@ -12,3 +12,5 @@ notes/sources/
 /compute/record/certs_43_50_C8/
 /compute/programme4/ladder/logs/orb_psl2_31.json
 __pycache__/
+*.so
+/compute/below157/engine/out.json

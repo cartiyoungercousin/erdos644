@@ -1,7 +1,7 @@
 name = "lean644"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Lean644", "Nine"]
+defaultTargets = ["Lean644", "Nine", "Bound157"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -38,3 +38,8 @@ globs = ["Cert865.+"]
 name = "Cert8575"
 roots = ["Cert8575"]
 globs = ["Cert8575.+"]
+
+[[lean_lib]]
+name = "Bound157"
+roots = ["Bound157"]
+globs = ["Bound157.+"]
