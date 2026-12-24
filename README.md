@@ -20,7 +20,7 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A bound for all families, checked by Lean:** every k-uniform (7,2) family has τ ≤ ⌈3001k/3500⌉ + 3 (about 0.8574k), which is below ⌈7k/8⌉ once k ≥ 225. No priority or record is claimed. Proof and limits: [`notes/BOUND8575.md`](notes/BOUND8575.md); the earlier, weaker version is [`notes/BOUND865.md`](notes/BOUND865.md).
 
-**A candidate below 157k/187, not verified:** τ ≤ 156.977k/187 + O(1), about 0.83945k. It has passed AI checks only: **no human referee, and the combined theorem is not in Lean**. It builds on F. Moreno Ruiz's bound ⌈157k/187⌉ + 1, whose proof is that author's work and is formalised here in [`Bound157/`](Bound157/). The argument, its weak points and the commands to run it are in [`notes/BOUND156977.md`](notes/BOUND156977.md). Please try to break it.
+**A slightly better bound, checked by Lean:** τ ≤ ⌈156977k/187000⌉ + 1000002 for k ≥ 10¹² (about 0.83945k), and ⌈156977k/187000⌉ + 2·10¹² for every k. It builds on F. Moreno Ruiz's bound ⌈157k/187⌉ + 1, and the method is that author's (formalised here in [`Bound157/`](Bound157/)). No human referee; novelty checked only by a web search. Details: [`notes/BOUND156977.md`](notes/BOUND156977.md).
 
 The main results are bounds on τ in terms of n, the number of points the family lives on. They do not bound f(k,7) on their own, because adding a fresh private point to every member keeps property (7,2) and τ while making n as large as you like. They do say that a counterexample must use many points. Write s = n − 7k/4.
 

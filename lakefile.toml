@@ -43,3 +43,12 @@ globs = ["Cert8575.+"]
 name = "Bound157"
 roots = ["Bound157"]
 globs = ["Bound157.+"]
+
+# The candidate bound 156.977k/187. Not a default target: some modules need about 8 GB of memory.
+[[lean_lib]]
+name = "Paper156977"
+roots = ["Paper156977.Final"]
+
+[[lean_lib]]
+name = "Cand"
+roots = ["Cand.Final"]

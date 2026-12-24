@@ -15,7 +15,7 @@ fi
 
 # 2. Banned escape hatches anywhere in Lean sources (comments included, to be safe).
 banned='\bsorry\b|\badmit\b|^\s*axiom\b|\bnative_decide\b|implemented_by|@\[extern|\bunsafe\b|debug\.skipKernelTC|Lean\.ofReduceBool|trustCompiler'
-if grep -rnE "$banned" Lean644 Lean644.lean Nine Nine.lean Bound157; then
+if grep -rnE "$banned" Lean644 Lean644.lean Nine Nine.lean Bound157 Paper156977 Cand; then
   echo "FAIL: banned construct found (see above)"
   fail=1
 else

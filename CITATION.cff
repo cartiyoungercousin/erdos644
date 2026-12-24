@@ -9,6 +9,7 @@ date-released: "2026-12-22"
 commit: "371dbb40af46ec1a517a2a7f1282ba41417787b4"
 abstract: >-
   Partial results on Erdős problem #644 (transversals of families of k-sets
-  in which any 7 members are met by 2 points), including a Lean-checked bound
-  of ceil(3001k/3500)+3. The conjectured 3k/4 remains open. Work done with AI
+  in which any 7 members are met by 2 points), including Lean-checked upper
+  bounds, the best being 156.977k/187 + O(1), which builds on F. Moreno Ruiz's
+  157k/187. The conjectured 3k/4 remains open. Work done with AI
   agents.
