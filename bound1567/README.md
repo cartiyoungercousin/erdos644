@@ -24,7 +24,7 @@ This improves [`bound1569/`](../bound1569/) by a small amount.
 
 ## Lower claims by others (as of 30 December 2026)
 
-- llopez-s (above): 5k/6 + 1. A hand review by an AI session here found no error; it is not Lean-checked here.
+- llopez-s (above): 5k/6 + 1. Since formalised in Lean here: [`bound56/`](../bound56/).
 - Keven Crick, <https://github.com/Keven-Crick/erdos-644-property-7-2-upper-bound>: 61k/73 + 1. The author reports a
   full Lean proof; we checked a certificate but have not built the Lean.
 

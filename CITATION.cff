@@ -11,6 +11,7 @@ abstract: >-
   Partial results on Erdős problem #644 (transversals of families of k-sets
   in which any 7 members are met by 2 points), including Lean-checked upper
   bounds, the best here being 156.7k/187 + O(1), which builds on F. Moreno Ruiz's
-  157k/187 and on requests by L. Lopez Sanz and OpenAI Codex; lower bounds
-  by others are claimed. The conjectured 3k/4 remains open. Work done with AI
+  157k/187 and on requests by L. Lopez Sanz and OpenAI Codex. Also included:
+  a Lean formalisation of the lower bound 5k/6 + 1 due to L. Lopez Sanz and
+  OpenAI Codex. The conjectured 3k/4 remains open. Work done with AI
   agents.
