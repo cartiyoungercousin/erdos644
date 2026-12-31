@@ -38,6 +38,8 @@ The printed axioms should be `propext`, `Classical.choice` and `Quot.sound`. It 
 - Checked: the Lean kernel, with no `sorry` and no `native_decide`.
 - A separate AI session (same model family) audited it: statement, restatement, satisfiable hypotheses, clean rebuild
   and `leanchecker` (without `--fresh`). `IndependentAudit.lean` is its test file.
-- **Not checked:** no human referee and no second kernel.
+- A second, independent kernel (nanoda 0.4.31) also accepts the theorem and `audit`, with only the three axioms allowed
+  (31 December; Mathlib taken as prebuilt).
+- **Not checked:** no human referee.
 - We know of no other Lean proof of the full statement (the authors' Lean file covers the final numerical system), but
   have not searched thoroughly.

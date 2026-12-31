@@ -49,5 +49,7 @@ or the search may fail to close; whatever it produces, the kernel checks it.
 - A separate AI session (same model family) audited it: restated the theorems without the development's definitions,
   showed the hypotheses are satisfiable, rebuilt 117 modules with identical output and replayed them with `leanchecker`
   (without `--fresh`). `audit/IndependentAudit.lean` is its test file.
-- **Not checked:** no human referee, no second kernel, and whether it is new has not been checked thoroughly.
+- A second, independent kernel (nanoda 0.4.31) also accepts both theorems, with only the three axioms allowed
+  (31 December; the certificate data of one rebuild, Mathlib taken as prebuilt).
+- **Not checked:** no human referee, and whether it is new has not been checked thoroughly.
 - There is no written paper proof of the step beyond Lemmas 1–4; it is the certificate tree.
