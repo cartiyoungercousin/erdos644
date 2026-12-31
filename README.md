@@ -20,7 +20,7 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A bound for all families, checked by Lean:** every k-uniform (7,2) family has τ ≤ ⌈3001k/3500⌉ + 3 (about 0.8574k), which is below ⌈7k/8⌉ once k ≥ 225. No priority or record is claimed. Proof and limits: [`notes/BOUND8575.md`](notes/BOUND8575.md); the earlier, weaker version is [`notes/BOUND865.md`](notes/BOUND865.md).
 
-**Special cases, details withheld for now (31 December 2026):** I also have Lean-checked proofs that the conjectured 3k/4 bound holds, up to lower-order terms, for two restricted classes of families. They do not give any new bound for general families, and whether they are new has not been checked.
+**Special cases, details withheld for now (31 December 2026):** I also have Lean-checked proofs that the conjectured 3k/4 bound holds, up to lower-order terms, for two restricted classes of families. They do not give any new bound for general families, and whether they are new has not been checked. SHA-256 fingerprint of the private proof files, so that they can be checked against this date if released: `8bc1496c9e5ec3137ff2549871044d8a0af8d172bd829be201521b8f743be8c5`.
 
 **The lowest bound in this repository, checked by Lean:** τ ≤ ⌈156700k/187000⌉ + 2·10¹² for every k (about 0.83797k), using requests due to L. Lopez Sanz and OpenAI Codex on top of the method below. Statement, credit and limits: [`bound1567/`](bound1567/).
 
