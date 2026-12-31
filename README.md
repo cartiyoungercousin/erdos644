@@ -22,7 +22,7 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **Special cases, details withheld for now (31 December 2026):** I also have Lean-checked proofs that the conjectured 3k/4 bound holds, up to lower-order terms, for two restricted classes of families. They do not give any new bound for general families, and whether they are new has not been checked. SHA-256 fingerprint of the private proof files, so that they can be checked against this date if released: `8bc1496c9e5ec3137ff2549871044d8a0af8d172bd829be201521b8f743be8c5`.
 
-**A restricted case, details withheld for now (31 December 2026):** I have a Lean-checked proof of an upper bound that improves, in one restricted case of the problem, on what I knew for that case. It passed a separate automated audit, including a second proof kernel; no person has refereed it. It does not change the general bound and is not a solution. No priority is claimed.
+**A restricted case, details withheld for now (31 December 2026):** I have a Lean-checked proof of an upper bound that improves, in one restricted case of the problem, on what I knew for that case. It passed a separate automated audit, including a second proof kernel; no person has refereed it. I also have a hand proof of a further improvement in that case, checked by a separate automated referee but not in Lean. It does not change the general bound and is not a solution. No priority is claimed.
 
 **The lowest bound in this repository, checked by Lean:** τ ≤ ⌈156700k/187000⌉ + 2·10¹² for every k (about 0.83797k), using requests due to L. Lopez Sanz and OpenAI Codex on top of the method below. Statement, credit and limits: [`bound1567/`](bound1567/).
 
