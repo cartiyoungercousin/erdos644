@@ -24,6 +24,8 @@ So f(k,7)/k lies between about 0.75 and 0.875. Erdős asked whether f(k,7) = (3/
 
 **A restricted case, details withheld for now (31 December 2026):** I have a Lean-checked proof of an upper bound that improves, in one restricted case of the problem, on what I knew for that case. It passed a separate automated audit, including a second proof kernel; no person has refereed it. I also have a hand proof of a further improvement in that case, checked by a separate automated referee but not in Lean. It does not change the general bound and is not a solution. No priority is claimed.
 
+**Further progress, details withheld (1 January 2027):** since the note above I have a further partial step in the same restricted case. A separate automated referee checked the hand proof; no person has. It is not Lean-checked, it covers only some of the cases needed, and it gives no new bound yet. The problem is still open.
+
 **The lowest bound in this repository, checked by Lean:** τ ≤ ⌈156700k/187000⌉ + 2·10¹² for every k (about 0.83797k), using requests due to L. Lopez Sanz and OpenAI Codex on top of the method below. Statement, credit and limits: [`bound1567/`](bound1567/).
 
 **A slightly weaker bound, checked by Lean:** τ ≤ ⌈156900k/187000⌉ + 1000002 for k ≥ 10¹² (about 0.83904k), and ⌈156900k/187000⌉ + 2·10¹² for every k. It builds on F. Moreno Ruiz's bound ⌈157k/187⌉ + 1, and the method is that author's: Lemmas 1–4 of that proof, and its requests and covering patterns (with others found by computer) as moves of a computer search. No human referee; whether it is new has not been checked thoroughly. Proof, credit and how to rebuild it: [`bound1569/`](bound1569/). An earlier, weaker version (156.977) is in [`notes/BOUND156977.md`](notes/BOUND156977.md).
